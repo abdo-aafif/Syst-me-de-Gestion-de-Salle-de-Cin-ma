@@ -1,0 +1,112 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+.first {
+    text-decoration: none;
+    color: #5dbea3;
+    margin: 20px;
+    display: inline-block;
+}
+
+.rs {
+    background-color: #5dbea3;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.rs svg {
+    fill: #fff;
+    margin-right: 5px;
+}
+
+.rs span {
+    vertical-align: middle;
+}
+
+div {
+    text-align: center;
+    margin: 20px;
+}
+
+h2 {
+    color: #333;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+strong {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.champ {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.bouton {
+    background-color: #5dbea3;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.bouton:hover,.btn:hover ,.rs:hover{
+    background-color: #ea7f5e;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);}
+
+.flexx{
+    display: flex;
+    justify-content:space-around;
+    
+    
+}
+.tab {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tab .th1, .tab .td1 {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+.tab .td2{
+    border: 1px solid #ddd;
+}
+.tab th {
+    background-color: #5dbea3;
+    color: #fff;
+}
+.btn{
+    /* background-color: #3498db; */
+    background-color: rgb(177, 25, 25);
+    color: #fff;
+    border: none;
+    padding: 10px 15px; 
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 10px;
+}
